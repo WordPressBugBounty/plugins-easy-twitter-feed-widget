@@ -1,109 +1,117 @@
-=== Easy Twitter Feed Widget Plugin ===
-Contributors: designorbital
-License: GPLv3
-License URI: http://www.gnu.org/licenses/gpl.html
-Tags: twitter, twitter feed, tweet, twitter widget, feed, widget, twitter sidebar, social, social media, sidebar, plugin
-Requires at least: 4.7
-Tested up to: 4.9.1
-Stable tag: 0.9
+=== Easy Twitter Feed Widget ===
+Contributors:      designorbital
+Tags:              twitter, x, tweets, social, block
+Requires at least: 7.1
+Tested up to:      7.2
+Requires PHP:      7.4
+Stable tag:        1.0.0
+License:           GPL-3.0-or-later
+License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
-Add twitter feeds on your WordPress site by using the Easy Twitter Feed Widget plugin.
+Show the X (formerly Twitter) posts you choose, and a Follow on X card, with blocks and ready-made designs. No API key needed.
 
 == Description ==
 
-Easy Twitter Feed Widget plugin uses the `Twitter Widget` without creating an API to display tweets on your WordPress site. There is no need to create Twitter application. Easy Twitter Feed Widget Plugin provides a nice interface to implement your tweets in an easy way.
+[Live demo](https://plugins.designorbital.com/easy-twitter-feed-widget-plugin/) | [Documentation](https://designorbital.com/wordpress-doc/how-to-show-x-posts-in-wordpress/) | [Plugin page](https://designorbital.com/wordpress-plugin/free-wordpress-twitter-feed-plugin/)
 
-If you are planning to display twitter timeline on your blog's sidebar without bells and whistles than our plugin can be your ideal choice.
+Easy Twitter Feed Widget adds two blocks for X, formerly Twitter:
 
-= Features =
-* Easy Twitter Feed Widget Plugin is very easy to setup and use.
-* You can blend your tweets professionally with the layout of any WordPress theme.
-* Make it your own by customizing the link color, border color, background choice and other useful options.
+* **X Posts** shows the posts you choose. Paste their links and they become cards in your theme's look.
+* **Follow on X** is a small card with your name, picture and a follow button.
 
-= Further Useful Stuff =
-Easy Twitter Feed Widget plugin is developed by DesignOrbital. You may be interested to use our [Premium WordPress Themes](https://designorbital.com/) or [Free WordPress Themes](https://designorbital.com/free-wordpress-themes/) to run your website under the clean and SEO optimized code.
+**Please note: this is not an automatic feed.** You choose the posts, and new posts do not appear by themselves. X's free timeline no longer loads reliably on other websites, and X charges for the access an automatic feed needs.
+
+= What you get =
+
+* **Twelve ready-made designs**: cards, soft cards, lines, speech bubbles, one large post and a small sidebar list for posts, and six designs for the Follow card. Or start blank.
+* **No API key and no X developer account.**
+* **Fast**: posts are saved on your site. Cards load no script and nothing from X.
+* **Columns or a list**, with WordPress's own layout, color, border and text settings.
+* **X's official embed** as a second choice, when you want to show photos and videos on your page.
+* **Works in the Site Editor**: use the blocks in pages, posts, templates, headers and footers.
+
+= How to use it =
+
+1. Add the **X Posts** block and choose a design.
+2. On X, open a post's Share menu and choose Copy link. Paste one or more links into the block.
+3. Select a post to add its author's picture. X's free service does not send it.
+
+= Do you use the old widget? =
+
+Your widget and its settings are kept. Because X's timeline often stays empty for visitors, the widget now shows a **Follow on X card** with your username. To go back to X's timeline, open **Settings → Easy Twitter Feed Widget → Settings**.
+
+= More from DesignOrbital =
+
+[DesignOrbital Starter Blocks](https://wordpress.org/plugins/designorbital-starter-blocks/) adds more free blocks, such as a slider, counters and a countdown.
+
+= Source code =
+
+The readable source of the built files is in the `src` folder. Build it with `npm install` and `npm run build`.
+
+This plugin is made by DesignOrbital and is not connected to or endorsed by X Corp.
+
+== External services ==
+
+This plugin uses two services of X Corp. ([Terms of Service](https://x.com/tos), [Privacy Policy](https://x.com/privacy)):
+
+* **X's embed service (publish.x.com)** gets the text, author and date of a post. Your server contacts it only when someone adds or refreshes a post in the editor, and sends the link of that post. Your visitors never contact it.
+* **X's embed script (platform.twitter.com/widgets.js)** draws X's own embed and timeline. It loads only on pages where you choose "X's official embed" in the X Posts block, or "X's own timeline" for the old widget. Visitors' browsers then connect to X, which receives their IP address and browser details and can set cookies.
+
+With the default settings, your visitors' browsers do not connect to X until they click a link.
 
 == Installation ==
 
-1. Upload the `easy-twitter-feed-widget` folder to the `/wp-content/plugins/` directory
-1. Activate the Easy Twitter Feed Widget plugin through the 'Plugins' menu in WordPress
-1. Configure the plugin by going to the `Settings > Easy Twitter Feed Widget Options`
-1. Use the Easy Twitter Feed Widget by going to the `Appearance > Widgets`
+1. In your dashboard, go to **Plugins → Add New Plugin** and search for "Easy Twitter Feed Widget".
+2. Install and activate the plugin.
+3. Edit a page and add the **X Posts** or **Follow on X** block.
 
-= Timeline Type =
+== Frequently Asked Questions ==
 
-You can display tweets by using one of the following two methods.
+= Can it show my latest posts automatically? =
 
-1. Twitter Username
-1. Twitter Widget ID
+No. X charges for that access, and its free timeline is not reliable. You choose the posts yourself.
 
-= Twitter Username =
+= Why does my old widget show a card instead of tweets? =
 
-1. It is easy method to setup twitter widget. You only need to enter your twitter username in the Twitter Username field.
+X's free timeline often shows visitors only a link or an empty space. The card always works. You can switch back in **Settings → Easy Twitter Feed Widget → Settings**; check the result in a private window.
 
-= Twitter Widget ID =
+= My widget disappeared after the update. Why? =
 
-1. You can setup twitter widget by using Widget ID. Here are the steps to get your Twitter Widget ID.
+It was made with a Widget ID and has no username of yours. Edit the widget and enter your X username.
 
-= How to get Twitter Widget ID =
+= Why is there no author picture or photo? =
 
-1. Sign In to your `Twitter Account`
-1. Go to `Settings > Widgets > Create new`
-1. Click `Create Widget` button
-1. You can copy the Widget ID from `Browser Address Bar` e.g. `344713329262084096`
-1. OR You can copy the Widget ID from the given HTML under the Widget Preview i.e. `data-widget-id="344713329262084096"`
+X's free service sends only the text, the author's name and the date. Choose the author's picture once in the block. To show photos and videos, set **Show posts as** to X's official embed.
+
+= What happens when a post is changed or deleted on X? =
+
+The card keeps the text it had. Select the post and use the refresh button in its toolbar, or remove it.
 
 == Screenshots ==
 
-1. Easy Twitter Feed Widget Plugin Options: You can control the loading of Twitter script manually. You may disable it, if your WordPress theme supports twitter script already.
-2. Easy Twitter Feed Widget: You may place your twitter feed in the sidebar or any other widgetized area of your WordPress theme by placing Easy Twitter Feed Widget.
-3. Easy Twitter Feed Widget Backend Example: You can cusomize your twitter widget to blend with any WordPress theme by adjusting an easy to use available options like Twitter Tweet limit, border color, link color etc.
-4. Easy Twitter Feed Widget Frontend Example: You can use our twitter widget with any color scheme of your WordPress theme. This is an example of Light and Dark WordPress theme layout.
+1. X Posts as cards, with a Follow on X card below.
+2. Choose from six ready-made designs for your posts.
+3. Paste the links of the posts, one per line.
+4. The X Posts block and its settings in the editor.
 
 == Changelog ==
+
+= 1.0.0 =
+
+* New: X Posts block, with six ready-made designs.
+* New: Follow on X block, with six ready-made designs.
+* New: Admin page under Settings → Easy Twitter Feed Widget.
+* Changed: The old widget shows a Follow on X card, because X's timeline no longer loads reliably. You can switch back in the settings.
+* Changed: X's script loads only on pages that need it.
+* Security: The old widget escapes everything it prints.
+* Requires WordPress 7.1 and PHP 7.4.
 
 = 0.9 - December 20, 2017 =
 
 * Update: Redirect to welcome screen upon plugin activation is dropped.
-* Update: Double slash fixed in `wp_enqueue_script`.
 * Update: Fixed text domain.
-* Update: POT file updated.
-* Update: Readme file updated.
 
-= 0.8 - September 9, 2017 =
+== Upgrade Notice ==
 
-* Enhancement: Settings page improvements.
-* Update: POT file updated.
-* Update: Readme file updated.
-
-= 0.7 - September 5, 2017 =
-
-* Enhancement: Code improvements.
-
-= 0.6 - December 18, 2016 =
-
-* New: Twitter embedded timeline can be displayed by using Twitter username.
-* New: Widget Id is optional now.
-* Enhancement: Plugin is re-written to provide an easy interface and secured code.
-* Hardening: Code hardening.
-
-= 0.5 - December 18, 2015 =
-
-* Enhancement: WP_Widget is deprecated and replaced with __construct().
-
-= 0.4 - July 27, 2015 =
-
-* Enhancement: No widget title HTML markup will print when the widget title is empty.
-
-= 0.3 - November 13, 2014 =
-
-* Enhancement: Speed Improvements.
-* Update: Twitter widget JS.
-
-= 0.2 - June 09, 2014 =
-
-* Bug Fix: Fixed `Show Replies` option.
-
-= 0.1 =
-
-* Initial release.
+= 1.0.0 =
+X's free timeline no longer loads reliably, so the old widget now shows a Follow on X card. You can switch back in the settings. New blocks: X Posts and Follow on X.
